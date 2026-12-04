@@ -28,6 +28,6 @@ I develop mathematical models, simulation frameworks, and decision-support tools
 
 ### Academic & Professional Links
 
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/javierguandalini/)
 * **Google Scholar / ORCID:** [Add your profile link](https://orcid.org)
 * **Contact:** [your.email@domain.com](mailto:your.email@domain.com)
